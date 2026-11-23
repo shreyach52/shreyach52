@@ -7,7 +7,7 @@
  |_,-'_)             the one that remains, however unlikely,
  /##C '\  (          is the right answer.
 ' |'   -{.  )
-  /\__-'\[]     Elementary my dear Watson.
+  /\__-'\[]     
  /`-_`\
  '     \
 
